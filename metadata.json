@@ -1,0 +1,6 @@
+{
+  "name": "SalesHarian",
+  "description": "Aplikasi monitoring pencapaian sales harian (SPD, STD, APC) dengan fitur CRUD lengkap yang terhubung ke database Google Sheets melalui Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
