@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SalesHarian</string>
+    <string name="app_subtitle">Monitoring SPD, STD &amp; APC</string>
+    <string name="nav_dashboard">Ringkasan</string>
+    <string name="nav_charts">Grafik</string>
+    <string name="nav_records">Data Harian</string>
+    <string name="nav_settings">Target &amp; Sync</string>
+    <string name="action_input_today">+ Input Hari Ini</string>
+    <string name="action_set_target">Atur Target</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_sync">Sinkronkan</string>
+</resources>
